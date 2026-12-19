@@ -1,2 +1,2 @@
 # Superhero-VS-Parasites-
-A Python terminal survival &amp; strategy game with 2 shields, 50 parasites, and 3 branching endings!
+🦸 A Python terminal game where you battle waves of parasites, protect your shields, and try not to get infected! 🦠
